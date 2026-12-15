@@ -1,2 +1,60 @@
-# storemundi-mcp
-Connect AI assistants to European webshop data with StoreMundi MCP
+# StoreMundi MCP
+
+Search European webshops by country, ecommerce platform and installed tools from your AI assistant. Track technology changes and enrich lists of domains.
+
+[Documentation](https://storemundi.eu/api-docs/mcp/) · [StoreMundi](https://storemundi.eu/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=storemundi)
+
+## Connect
+
+Add `https://storemundi.eu/mcp` as a remote **Streamable HTTP** server. Sign in with your StoreMundi account when prompted. StoreMundi hosts the service. This repository provides client settings and registry metadata.
+
+### Claude Code
+
+~~~sh
+claude mcp add --transport http storemundi https://storemundi.eu/mcp
+~~~
+
+Open `/mcp` in Claude Code, select StoreMundi and authenticate.
+
+### Cursor
+
+Merge this into `.cursor/mcp.json` in your project, preserving existing servers.
+
+~~~json
+{
+  "mcpServers": {
+    "storemundi": { "url": "https://storemundi.eu/mcp" }
+  }
+}
+~~~
+
+### VS Code
+
+Merge this into `.vscode/mcp.json` and start StoreMundi from the MCP server list.
+
+~~~json
+{
+  "servers": {
+    "storemundi": { "type": "http", "url": "https://storemundi.eu/mcp" }
+  }
+}
+~~~
+
+## Check the connection
+
+Ask your assistant to **use StoreMundi to list the available countries**. If it cannot find `list_countries`, check the endpoint and restart the connection. If authentication fails, reconnect your account.
+
+## Try these prompts
+
+- Count Dutch Shopify stores using Klaviyo. Return only the count.
+- Show five Belgian WooCommerce stores. Include domain and detected marketing tools.
+- Find recent ecommerce platform changes in Germany. Include the previous platform when available.
+- Find shops similar to a domain I provide and explain what they share.
+
+## Access and usage
+
+For clients without OAuth, store a [StoreMundi API key](https://storemundi.eu/account/#api) in your client's secret store and pass it in the `Authorization` header as `Bearer <API_KEY>`. Keep credentials out of Git and shared prompts.
+
+Your plan's API limits apply. Review exports, saved list changes, watches and webhooks before approving them.
+
+Registry ID: `eu.storemundi/mcp`
