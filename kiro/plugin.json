@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "storemundi",
+  "version": "1.0.0",
+  "description": "Research European ecommerce stores, compare technology adoption, find relevant leads and monitor platform changes with StoreMundi.",
+  "author": {
+    "name": "StoreMundi",
+    "url": "https://storemundi.eu",
+    "email": "info@storemundi.eu"
+  },
+  "keywords": [
+    "storemundi",
+    "ecommerce intelligence",
+    "webshop research",
+    "shopify stores",
+    "woocommerce stores",
+    "magento stores",
+    "technology adoption",
+    "platform migration",
+    "ecommerce leads",
+    "store enrichment"
+  ],
+  "homepage": "https://storemundi.eu/api-docs/mcp/",
+  "repository": "https://github.com/storemundi/storemundi-mcp",
+  "license": "MIT"
+}
