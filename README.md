@@ -58,3 +58,14 @@ For clients without OAuth, store a [StoreMundi API key](https://storemundi.eu/ac
 Your plan's API limits apply. Review exports, saved list changes, watches and webhooks before approving them.
 
 Registry ID: `eu.storemundi/mcp`
+
+
+## Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=storemundi&config=%7B%22url%22%3A%22https%3A%2F%2Fstoremundi.eu%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Sign in when Kiro requests authorization. For task-specific guidance, see the [StoreMundi Power for Kiro](kiro/README.md).
+
+## Privacy and support
+
+[Privacy Policy](https://storemundi.eu/privacy/) · Support: info@storemundi.eu
