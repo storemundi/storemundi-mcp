@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "storemundi": {
+      "type": "http",
+      "url": "https://storemundi.eu/mcp"
+    }
+  }
+}
