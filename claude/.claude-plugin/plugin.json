@@ -7,5 +7,23 @@
     "name": "WSV Commerce B.V.",
     "url": "https://storemundi.eu"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "webshops",
+    "Shopify",
+    "WooCommerce",
+    "lead generation",
+    "market research",
+    "technology intelligence",
+    "sales prospecting",
+    "CRM enrichment",
+    "Europe"
+  ],
+  "homepage": "https://storemundi.eu/",
+  "repository": "https://github.com/storemundi/storemundi-mcp",
+  "privacyPolicyUrl": "https://storemundi.eu/privacy/",
+  "supportUrl": "https://storemundi.eu/contact/",
+  "documentationUrl": "https://storemundi.eu/api-docs/mcp/",
+  "termsOfServiceUrl": "https://storemundi.eu/terms-of-sale/"
 }
