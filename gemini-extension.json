@@ -1,0 +1,11 @@
+{
+  "name": "storemundi",
+  "version": "1.1.0",
+  "description": "Search European webshops by country, platform and technology and track ecommerce platform changes.",
+  "mcpServers": {
+    "storemundi": {
+      "httpUrl": "https://storemundi.eu/mcp",
+      "trust": false
+    }
+  }
+}
