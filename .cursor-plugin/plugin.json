@@ -1,0 +1,25 @@
+{
+  "name": "storemundi",
+  "displayName": "StoreMundi",
+  "version": "1.0.0",
+  "description": "Research European ecommerce markets, discover online stores by platform and technology, enrich company domains, find similar shops and track technology changes.",
+  "author": {
+    "name": "WSV Commerce B.V.",
+    "email": "info@storemundi.eu"
+  },
+  "homepage": "https://storemundi.eu/",
+  "repository": "https://github.com/storemundi/storemundi-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "webshops",
+    "shopify",
+    "woocommerce",
+    "market research",
+    "technology intelligence",
+    "lead generation",
+    "europe"
+  ],
+  "skills": "./claude/skills/",
+  "mcpServers": "./mcp.json"
+}
