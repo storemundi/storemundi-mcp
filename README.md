@@ -1,5 +1,7 @@
 # StoreMundi MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-storemundi-storemundi-mcp-e5b5eef2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-storemundi-storemundi-mcp-e5b5eef2)
+
 Search European webshops by country, ecommerce platform and installed tools from your AI assistant. Track technology changes and enrich lists of domains.
 
 [Documentation](https://storemundi.eu/api-docs/mcp/) · [StoreMundi](https://storemundi.eu/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=storemundi)
