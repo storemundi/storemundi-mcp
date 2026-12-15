@@ -1,0 +1,11 @@
+{
+  "name": "storemundi",
+  "displayName": "StoreMundi",
+  "version": "1.0.0",
+  "description": "Research European ecommerce markets, discover online stores by technology, compare similar shops, enrich company domains and monitor platform changes.",
+  "author": {
+    "name": "WSV Commerce B.V.",
+    "url": "https://storemundi.eu"
+  },
+  "license": "MIT"
+}
