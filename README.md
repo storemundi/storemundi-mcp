@@ -18,6 +18,10 @@ Open `/mcp` in Claude Code, select StoreMundi and authenticate.
 
 ### Cursor
 
+The [StoreMundi plugin](.cursor-plugin/plugin.json) includes the remote MCP connection and six reusable skills for ecommerce market research, prospecting, company enrichment, customer lookalikes, technology intelligence and platform migration monitoring. Sign in with your StoreMundi account when prompted.
+
+**Manual installation:**
+
 Merge this into `.cursor/mcp.json` in your project, preserving existing servers.
 
 ~~~json
@@ -59,13 +63,17 @@ Your plan's API limits apply. Review exports, saved list changes, watches and we
 
 Registry ID: `eu.storemundi/mcp`
 
-
 ## Kiro
 
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=storemundi&config=%7B%22url%22%3A%22https%3A%2F%2Fstoremundi.eu%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
 
 Sign in when Kiro requests authorization. For task-specific guidance, see the [StoreMundi Power for Kiro](kiro/README.md).
 
+## Plugin license
+
+The Cursor plugin configuration and bundled skills are [MIT-licensed](.cursor-plugin/LICENSE). The hosted StoreMundi service, database and private server source code are not licensed by this repository.
+
 ## Privacy and support
 
 [Privacy Policy](https://storemundi.eu/privacy/) · Support: info@storemundi.eu
+
